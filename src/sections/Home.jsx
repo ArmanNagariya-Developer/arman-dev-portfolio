@@ -164,8 +164,8 @@ const Home = () => {
               transition={{ duration: 7, repeat: Infinity, ease: "easeInOut", delay: 1 }}
               className="absolute -left-10 bottom-20 w-40 h-24 glass-card rounded-2xl backdrop-blur-xl border border-white/20 p-4 flex flex-col justify-center transform translate-z-30"
             >
-              <span className="text-2xl font-bold text-foreground">99+</span>
-              <span className="text-xs text-muted-foreground uppercase tracking-wider">Projects Shipped</span>
+              <span className="text-2xl font-bold text-foreground">15+</span>
+              <span className="text-xs text-muted-foreground uppercase tracking-wider">Projects Completed</span>
             </motion.div>
           </motion.div>
         </div>
